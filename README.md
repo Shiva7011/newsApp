@@ -20,3 +20,10 @@ A desktop news application built with Python and Tkinter that displays the lates
 - NewsAPI
 - Requests
 - Pillow (PIL)
+## Screenshots
+
+### Home Screen
+![Home Screen](Screenshot%20(292).png)
+
+### News Article Screen
+![News Article Screen](Screenshot%20(293).png)
